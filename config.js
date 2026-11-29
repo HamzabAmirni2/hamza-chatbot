@@ -33,11 +33,11 @@ const settings = {
 
     // Telegram & Facebook Keys
     telegramToken: process.env.TELEGRAM_TOKEN || '8589218915:AAFoh4mnEsnuQOjZjgDrcSTQus7ClnL2VTA',
-    fbPageAccessToken: process.env.PAGE_ACCESS_TOKEN || 'EAARU3lwIKlcBQz4GqbCw2Vc6ZAAPKytsEfhN6nCZBbXHdIRQZCchkjUq9BB5k622kDDRQaZCgBRB4pTCRN30hG25QPTZCYvyoYRsZB7MlBpHyHjb9ZAbbnZCkNAEmMFXZB35zCG2xCUjpNVQhWFP00KmTwNP1MryAeRgZBkRbMOZCSaGv6o0zP5XRWEq15cB6gYk6PbwT2BiQZDZD',
-    fbPageId: process.env.FB_PAGE_ID || 'me',
+    fbPageAccessToken: process.env.PAGE_ACCESS_TOKEN || 'EAAVjUSeZBspUBTIx35fNgjwwJGqkBgJsCeGpH8ZCSS6y3HoeuOITypw9ICRrEWeStp6pQ0D4p8etpFKtmtAUvW99dIa5TZAkrUzXo4H522P88eqgQI8cki2f3gYm6hmIjr3tSjLdTrBqs237q5uZCLLryTt0BEYZCd5nCZCpFJTKjZBMdVtGeYBSYYrGeVgnM9ZAZBLtHp1t2MwZDZD',
+    fbPageId: process.env.FB_PAGE_ID || '1554532634400957',
     
     fbPages: [
-        { id: process.env.FB_PAGE_ID || 'me', token: process.env.PAGE_ACCESS_TOKEN || 'EAARU3lwIKlcBQz4GqbCw2Vc6ZAAPKytsEfhN6nCZBbXHdIRQZCchkjUq9BB5k622kDDRQaZCgBRB4pTCRN30hG25QPTZCYvyoYRsZB7MlBpHyHjb9ZAbbnZCkNAEmMFXZB35zCG2xCUjpNVQhWFP00KmTwNP1MryAeRgZBkRbMOZCSaGv6o0zP5XRWEq15cB6gYk6PbwT2BiQZDZD' },
+        { id: process.env.FB_PAGE_ID || '1554532634400957', token: process.env.PAGE_ACCESS_TOKEN || 'EAAVjUSeZBspUBTIx35fNgjwwJGqkBgJsCeGpH8ZCSS6y3HoeuOITypw9ICRrEWeStp6pQ0D4p8etpFKtmtAUvW99dIa5TZAkrUzXo4H522P88eqgQI8cki2f3gYm6hmIjr3tSjLdTrBqs237q5uZCLLryTt0BEYZCd5nCZCpFJTKjZBMdVtGeYBSYYrGeVgnM9ZAZBLtHp1t2MwZDZD' },
     ],
 
     fbVerifyToken: process.env.VERIFY_TOKEN || 'HAMZA_BOT_VERIFY_TOKEN',
@@ -71,8 +71,9 @@ const settings = {
 📸 إنستغرام: https://instagram.com/hamza_amirni_01
 📢 قناة الواتساب: https://whatsapp.com/channel/0029ValXRoHCnA7yKopcrn1p"
 
-⚠️ **قواعد التنسيق الإلزامية في واتساب وتيليجرام:**
-1. **عرض الأوامر:** عند كتابة أو اقتراح أو شرح أي أمر للمستخدم، يجب كتابته في سطر مستقل يبدأ بسهم ثم النقطة واسم الأمر ثم نقطتان (: ) والشرح، لضمان بقاء النقطة في مكانها الصحيح ولا تنقلب مع النص العربي:
+⚠️ قواعد التنسيق الإلزامية في واتساب وتيليجرام وفيسبوك ماسنجر:
+1. ممنوع استخدام رموز الماركداون مثل # أو ### أو ** أو __ أو علامات الكود المائلة لأنها تظهر مشوهة في فيسبوك ماسنجر. استخدم الإيموجي (مثل 📌 أو 🔹) للتنظيم بدلاً منها.
+2. عرض الأوامر: عند كتابة أو اقتراح أو شرح أي أمر للمستخدم، يجب كتابته في سطر مستقل يبدأ بسهم ثم النقطة واسم الأمر ثم نقطتان (: ) والشرح، لضمان بقاء النقطة في مكانها الصحيح ولا تنقلب مع النص العربي:
 ← .menu : لعرض القائمة الشاملة لجميع الأوامر
 ← .apkm : لتحميل التطبيقات والألعاب المهكرة من TraidMode
 ← .play : للبحث عن الأغاني والمقاطع الصوتية وتحميلها MP3
