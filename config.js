@@ -32,7 +32,7 @@ const settings = {
     aimlApiKey: process.env.AIML_API_KEY || '',
 
     // Telegram & Facebook Keys
-    telegramToken: process.env.TELEGRAM_TOKEN || '8589218915:AAFoh4mnEsnuQOjZjgDrcSTQus7ClnL2VTA',
+    telegramToken: process.env.TELEGRAM_TOKEN || '9037904081:AAF0O_8_NG_AZYvx363_7lvGqUNmKoCmPT0',
     fbPageAccessToken: process.env.PAGE_ACCESS_TOKEN || 'EAAVjUSeZBspUBTIx35fNgjwwJGqkBgJsCeGpH8ZCSS6y3HoeuOITypw9ICRrEWeStp6pQ0D4p8etpFKtmtAUvW99dIa5TZAkrUzXo4H522P88eqgQI8cki2f3gYm6hmIjr3tSjLdTrBqs237q5uZCLLryTt0BEYZCd5nCZCpFJTKjZBMdVtGeYBSYYrGeVgnM9ZAZBLtHp1t2MwZDZD',
     fbPageId: process.env.FB_PAGE_ID || '1554532634400957',
     
